@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'"
+    />
+    <title>Offer Scout</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <div class="mark" data-i="ticket-percent"></div>
+        Offer Scout
+      </div>
+      <span class="flex"></span>
+      <button class="plain watch" data-do="settings" title="Automatic checks">
+        <span data-i="clock-3"></span><span id="watchState"></span><span data-i="chevron-down"></span>
+      </button>
+      <button
+        class="tool"
+        data-do="theme"
+        id="theme"
+        title="Appearance"
+        aria-label="Appearance"
+      ></button>
+      <button class="tool" data-do="help" title="How it works" aria-label="How it works">
+        <span data-i="circle-help"></span>
+      </button>
+      <span class="divider"></span>
+      <button id="several" data-do="several" title="Add several accounts (⇧⌘N)">Add several</button>
+      <button class="primary" title="Add account (⌘N)" data-do="add">
+        <span data-i="plus"></span>Add account
+      </button>
+    </header>
+    <main>
+      <section id="summary">
+        <img class="art" src="orbits.svg" alt="" />
+        <div class="eyebrow"><span data-i="sparkles"></span>ChatGPT offers</div>
+        <h1 id="heading" aria-live="polite"></h1>
+        <div class="row controls">
+          <button id="check" data-do="check" disabled>Check all</button><span id="stamp"></span>
+        </div>
+        <progress id="progress" hidden></progress>
+      </section>
+      <div id="setupbar" hidden></div>
+      <div id="notice" role="status" hidden></div>
+      <div class="row" id="tools">
+        <nav aria-label="Account views" id="nav"></nav>
+        <span class="flex"></span>
+        <label class="search"
+          ><span data-i="search"></span
+          ><input
+            id="query"
+            type="search"
+            placeholder="Search accounts"
+            aria-label="Search name or email"
+          /><kbd>⌘F</kbd></label
+        >
+        <label class="selector"
+          ><span data-i="list-filter"></span
+          ><select id="plan" aria-label="Filter offers by plan">
+            <option value="">All plans</option>
+            <option>Plus</option>
+            <option>Business</option>
+            <option>Pro</option>
+            <option>Enterprise</option>
+            <option>Edu</option></select
+          ><span data-i="chevron-down"></span
+        ></label>
+      </div>
+      <div id="list"></div>
+      <footer>
+        <span data-i="lock-keyhole"></span>Saved on this Mac<span class="flex"></span
+        ><span id="coverage"></span><span class="dot">·</span>Go offers excluded
+      </footer>
+    </main>
+    <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <script src="icons.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
