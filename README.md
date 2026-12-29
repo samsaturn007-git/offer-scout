@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/samsaturn007-git/offer-scout/releases/latest"><strong>Download for Mac</strong></a>
+  &nbsp; · &nbsp; <a href="#product-demo">Watch demo (30s)</a>
   &nbsp; · &nbsp; <a href="#connect-your-accounts">Get started</a>
   &nbsp; · &nbsp; <a href="#build-from-source">Build from source</a>
   &nbsp; · &nbsp; <a href="#privacy">Privacy</a>
@@ -31,6 +32,14 @@ Offer Scout reads the English pricing cards visible to each signed-in account. I
 - **With offers** shows saved matches. Filter by plan or search by account name or email. The Dock badge counts accounts with matches.
 - **Needs attention** groups expired logins, verification requests and incomplete checks. A failed refresh leaves the previous successful result marked *Last known result*.
 - **Automatic checks** can run every 6, 12 or 24 hours while the app is open and your Mac is awake. Click the clock to change the interval or turn checks off. Minimize the window to keep checking. Closing it quits the app.
+
+## Product demo
+
+Watch Offer Scout check three sample accounts, compare two offers and show the details of a Plus trial.
+
+https://github.com/user-attachments/assets/a4fc3a88-f19b-4138-ac1c-96b7cd14e9bc
+
+[Download the 30-second demo (MP4, 9.6 MB)](docs/offer-scout-demo.mp4?raw=true)
 
 ## Install
 
